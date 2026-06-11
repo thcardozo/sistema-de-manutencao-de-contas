@@ -66,5 +66,4 @@ Para executar o programa:
 
 ## Autor
 
-Thiago Cardozo
-Curso de Análise e Desenvolvimento de Sistemas
+Thiago Cardozo da Conceição 
